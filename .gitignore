@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+Output/
+dmg/
+assets/icon.ico
+assets/icon.icns
+*.dmg
+*.tar.gz
