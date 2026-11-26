@@ -1,8 +1,35 @@
-# Susurro
+<p align="center">
+  <img src="docs/banner.png" alt="Susurro: dictado por voz 100 % local" width="100%">
+</p>
 
-**Dictado por voz 100 % local para Windows, macOS y Linux.**
-Mantené `Ctrl + Espacio` en cualquier app, hablá, soltá: el texto aparece donde está el cursor.
-Nada de audio sale de tu computadora.
+<p align="center">
+  <a href="https://github.com/juanipro1979/susurro/releases/latest"><img src="https://img.shields.io/github/v/release/juanipro1979/susurro?style=for-the-badge&color=7c6cff&label=descargar" alt="Descargar"></a>
+  <img src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-1d2028?style=for-the-badge" alt="Plataformas">
+  <img src="https://img.shields.io/badge/100%25%20offline-4fd1c5?style=for-the-badge&labelColor=1d2028" alt="Offline">
+  <img src="https://img.shields.io/github/license/juanipro1979/susurro?style=for-the-badge&color=1d2028" alt="Licencia MIT">
+</p>
+
+<h3 align="center">Mantené <kbd>Ctrl</kbd> + <kbd>Espacio</kbd> en cualquier app, hablá, soltá.<br>El texto aparece donde está el cursor.</h3>
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Demostración: se mantiene Ctrl+Espacio, se habla y el texto aparece en el editor" width="760">
+</p>
+
+<p align="center">
+  <a href="https://github.com/juanipro1979/susurro/releases/latest/download/Susurro-Windows-Setup.exe"><b>⬇ Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/juanipro1979/susurro/releases/latest/download/Susurro-macOS.dmg"><b>⬇ macOS</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/juanipro1979/susurro/releases/latest/download/Susurro-Linux-x86_64.tar.gz"><b>⬇ Linux</b></a>
+</p>
+
+Nada de audio sale de tu computadora: sin nube, sin cuentas, sin suscripciones.
+
+## Capturas
+
+| Dictado | Modelos |
+| --- | --- |
+| <img src="docs/screen-dictado.png" alt="Pantalla de dictado"> | <img src="docs/screen-modelos.png" alt="Elección de modelos"> |
+| **Atajo** | **Ajustes** |
+| <img src="docs/screen-atajo.png" alt="Configuración del atajo"> | <img src="docs/screen-ajustes.png" alt="Ajustes"> |
 
 ## Qué tiene
 
@@ -50,6 +77,9 @@ python run.py
 ```
 
 Prueba sin micrófono: `python tools/selftest.py audio.wav small`
+
+Regenerar las imágenes de este README (usa datos de demo, no tu historial):
+`QT_QPA_PLATFORM=offscreen python tools/make_media.py`
 
 ## Compilar
 
